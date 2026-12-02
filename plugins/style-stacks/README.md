@@ -8,7 +8,7 @@ Style Stacks is a Figma plugin that saves the styling of a layer as a reusable *
 
 Classes are recipes, not live links: updating a class doesn't change layers you styled with it earlier.
 
-**[Install from Figma Community](https://www.figma.com/community/plugin/1699582515229984533)**
+**[Install from Figma Community](https://www.figma.com/community/plugin/1699582515229984533/style-stacks)**
 
 ## Quick start
 

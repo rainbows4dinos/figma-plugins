@@ -4,9 +4,9 @@ Monorepo for my Figma plugins and the design system they share.
 
 ## Plugins
 
-<a href="https://www.figma.com/community/plugin/1699582515229984533"><img src="docs/img/readme/style-stacks-cover.jpg" alt="Style Stacks" width="560"></a>
+<a href="https://www.figma.com/community/plugin/1699582515229984533/style-stacks"><img src="docs/img/readme/style-stacks-cover.jpg" alt="Style Stacks" width="560"></a>
 
-**[Style Stacks](plugins/style-stacks)**: save a layer's fills, strokes, corners, effects and Auto Layout as a class, apply it anywhere, and share classes through your library. [Install from Figma Community](https://www.figma.com/community/plugin/1699582515229984533).
+**[Style Stacks](plugins/style-stacks)**: save a layer's fills, strokes, corners, effects and Auto Layout as a class, apply it anywhere, and share classes through your library. [Install from Figma Community](https://www.figma.com/community/plugin/1699582515229984533/style-stacks).
 
 ## Layout
 
